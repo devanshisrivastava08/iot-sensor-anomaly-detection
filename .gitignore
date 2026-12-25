@@ -1,0 +1,9 @@
+venv/
+deploy_venv/
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.env
+.DS_Store
+/sensor_data.csv
